@@ -1,5 +1,5 @@
 
-def part1(f: TextIOWrapper):
+def part1(f):
     nums = {}
     
     for line in f:
@@ -16,7 +16,7 @@ def part1(f: TextIOWrapper):
     print(int(sortedKeys[0]) * int(sortedKeys[1]) * int(sortedKeys[2]))
 
 
-def part2(f: TextIOWrapper):
+def part2(f):
     nums = {}
     
     for line in f:
@@ -37,3 +37,5 @@ if __name__ == "__main__":
     with open("input/day1.txt") as f:
         part1(f)
         # part2(f)
+
+        
