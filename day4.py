@@ -15,7 +15,7 @@ def part1(f):
         line = line.strip()
         length = len(line)
 
-        for i in range(1, length):
+        for i in range(1, length + 1):
             modChars:dict = {}
 
             valid = True
@@ -40,7 +40,10 @@ def part1(f):
     print(total)
 
 
-
+#
+# No part 2 - i just changed the input.
+# input/day4.txt is original input.
+#
 
 
 
